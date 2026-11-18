@@ -8,7 +8,7 @@
 | Team Member | Student ID |
 |-------------|------------|
 | Nicholai Narine | 816010224 |
-| Member 2 | ID |
+| Lexi Balchan | 816044304 |
 | Member 3 | ID | 
 
 ## Project Overview
