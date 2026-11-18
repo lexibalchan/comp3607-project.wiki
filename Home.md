@@ -1,5 +1,16 @@
 # BlueJ Telemetry - Group 17
 
+## Team information
+
+**Course**: COMP3607 Object-Oriented Programming 2
+**Group:** 17
+
+| Team Member | Student ID |
+|-------------|------------|
+| Nicholai Narine | 816010224 |
+| Member 2 | ID |
+| Member 3 | ID | 
+
 ## Project Overview
 
 BlueJ Telemetry is a Java extension that records development
