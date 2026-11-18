@@ -1,0 +1,40 @@
+# BlueJ Telemetry - Group 17
+
+## Project Overview
+
+BlueJ Telemetry is a Java extension that records development
+activity within BlueJ and exports session data as JSON and PDF
+reports.
+
+The plugin collects compilation events and error details,
+class and method changes, completed method invocations and
+editor document change notifications.
+
+The JSON preserves detailed events and session metadata.
+The PDF summarizes compilation outcomes, estimated active
+and idle time, compiler error frequencies and class and 
+method progression.
+
+## Documentation
+
+This wiki will cover:
+
+- Project scope and limitations
+- Installation and usage
+- Architecture and class diagrams
+- Design patterns and SOLID principles
+- Testing and code coverage
+- JavaDocs and demonstration video
+
+## Session and activity measurements
+
+One session is tracked per BlueJ instance. Reports can be
+exported manually or when BlueJ shuts down normally.
+
+Active and idle time are estimates based on recorded editing
+events. They do not measure attention or productivity.
+The plugin does not store the source test entered during editing.
+
+## Repository
+
+[View the source code and README](https://github.com/lexibalchan/comp3607-project)
