@@ -171,13 +171,13 @@ The analytics classes are located in:
 
 The telemetry session and event models are located in: 
 
-[src/main/java/tt/uwi/telemetry] (https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/telemetry/model)
+[src/main/java/tt/uwi/telemetry](https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/telemetry/model)
 
 The export strategies and reporting implementation are located in:
 
-[src/main/java/tt/uwi/export] (https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/export)
+[src/main/java/tt/uwi/export](https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/export)
 
 The export commands are located in:
 
-[src/main/java/tt/uwi/commands] ( https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/commands)
+[src/main/java/tt/uwi/commands]( https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/commands)
 
