@@ -204,3 +204,14 @@ Each filename below has a matching .json and .pdf file:
 - calculator_method_added_removed
 - StudentGrades_error_and_correction
 - BankAccount_idle
+
+## Supporting evidence
+
+[View the test evidence folder](https://github.com/lexibalchan/comp3607-project/tree/main/doc/test-evidence)
+
+The folder contains:
+
+- Matching JSON and PDF exports for Calculator, StudentGrades,
+  and BankAccount.
+- Maven test-results and successful-build screenshots.
+- The JaCoCo coverage screenshot.
