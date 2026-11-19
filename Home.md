@@ -36,6 +36,7 @@ Use the following pages to explore the project:
 - [System Design](https://github.com/lexibalchan/comp3607-project/wiki/System-Design)
 - [Generated JavaDoc for API](https://github.com/lexibalchan/comp3607-project/wiki/Generated-JavaDoc-for-API)
 - [Testing and Validation](https://github.com/lexibalchan/comp3607-project/wiki/Testing-and-Validation)
+- [Demonstration Video](https://github.com/lexibalchan/comp3607-project/wiki/Demonstration-Video)
 
 ## Session and activity measurements
 
