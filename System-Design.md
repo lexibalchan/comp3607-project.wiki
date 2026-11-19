@@ -23,7 +23,9 @@ The project is organized into the following main packages:
 Each package has a defined responsibility, allowing components to interact without combining all functionality into a single class. 
 
 # Design Patterns
+
 ### Observer Pattern
+
 The Observer pattern is implemented in the collection layer to separate the components that produce telemetry events from those that receive and store them.
 
 The implementation consists of three main components:
@@ -38,7 +40,45 @@ Why this pattern was used:
 * Event distribution is centralized within **TelemetrySubject**.
 * Event collection and session storage remain separate responsibilities.
 
+#### Annotated implementation
+
+In TelemetrySubject:
+
+```java
+public void publish(TelemetryEvent event) {
+    for (TelemetryObserver observer : observers) {
+        observer.onTelemetryEvent(event);
+    }
+}
+```
+
+- The loop visits each registered observer.
+- Calling `onTelemetryEvent(event)` delivers the event through
+  the TelemetryObserver interface.
+- The subject does not need to know how each observer handles
+  the event.
+- These calls are synchronous; this method does not create a
+  background task.
+
+In TelemetryCollector:
+
+```java
+@Override
+public void onTelemetryEvent(TelemetryEvent event) {
+    session.addEvent(event);
+}
+```
+
+TelemetryCollector is the concrete observer. It receives the event
+and stores it in the session. This keeps event distribution in
+TelemetrySubject separate from event storage in TelemetryCollector.
+
+This supports the Single Responsibility Principle and allows
+additional observers to be registered without changing the
+event-producing listeners.
+
 ### Strategy Pattern
+
 The Strategy pattern is implemented in the export layer to support different report formats.
 
 The implementation consists of:
@@ -57,7 +97,38 @@ Why this pattern was used:
 * Report-generation logic remains separated by format.
 * Strategies can be changed at runtime.
 
+#### Annotated implementation
+
+In ExportService:
+
+```java
+private ExportStrategy strategy;
+
+public void setStrategy(ExportStrategy strategy) {
+    this.strategy = strategy;
+}
+
+public void export(TelemetrySession session, Path outputFile)
+        throws IOException {
+
+    strategy.export(session, outputFile);
+}
+```
+
+- The field uses the ExportStrategy interface rather than a
+  particular report implementation.
+- `setStrategy()` changes the selected export behaviour.
+- `export()` delegates the work to that selected strategy.
+- JsonExportStrategy and PdfExportStrategy supply the
+  format-specific behaviour.
+
+This supports Dependency Inversion because ExportService depends
+on an abstraction. It also supports Open/Closed: another strategy
+can be implemented without changing ExportService. The calling
+code must still select or configure the new strategy.
+
 ### Command Pattern
+
 The Command pattern is implemented in the commands package to encapsulate report export operations into individual objects.
 
 The implementation consists of:
@@ -77,6 +148,43 @@ Why this pattern was used:
 * The invoker does not need to know how each export is implemented.
 * Additional export commands can be introduced without changing the invoker.
 * Export execution is separated from the component that initiates the request.
+
+#### Annotated implementation
+
+In JsonExportCommand:
+
+```java
+@Override
+public void execute() throws IOException {
+
+    exportService.setStrategy(new JsonExportStrategy());
+
+    exportService.export(session, outputFile);
+}
+```
+
+The command stores its ExportService, session, and output path
+through its constructor. Its `execute()` method selects JSON
+export behaviour and asks the service to perform the export.
+
+PdfExportCommand follows the same structure but selects
+PdfExportStrategy.
+
+In CommandInvoker:
+
+```java
+public void run(ExportCommand command) throws IOException {
+    command.execute();
+}
+```
+
+The invoker depends on the ExportCommand interface. It can execute
+either concrete command without knowing its report format.
+
+BackgroundExporter creates and runs the commands inside its
+worker task. The Command pattern encapsulates the export request;
+the executor in BackgroundExporter provides the background
+execution. CommandInvoker itself does not create a thread.
 
 # Class Diagram
 Below you can open the PDF file containing the class diagram in order to zoom into the diagram since the text is small.
