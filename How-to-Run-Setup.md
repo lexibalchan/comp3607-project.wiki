@@ -205,15 +205,15 @@ These considerations are important when testing the plugin and evaluating the ge
 
 Source Code:
 The project configuration and build dependencies are defined in:
-[pom.xml]
+[pom.xml](https://github.com/lexibalchan/comp3607-project/blob/main/pom.xml)
 
 The main extension entry point is located in: 
-[TelemetryExtension.java]
+[TelemetryExtension.java](https://github.com/lexibalchan/comp3607-project/blob/main/src/main/java/tt/uwi/TelemetryExtension.java)
 
 The report generation and export functionality can be found in:
-[src/main/java/tt/uwi/export]
+[src/main/java/tt/uwi/export](https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/export)
 
 The project README also contains the original installation and usage instructions:
-[README.md]
+[README.md](https://github.com/lexibalchan/comp3607-project/blob/main/README.md)
 
 
