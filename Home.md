@@ -30,11 +30,10 @@ method progression.
 
 This wiki will cover:
 
-- Project scope and limitations
-- Installation and usage
-- Architecture and class diagrams
-- Design patterns and SOLID principles
-- Testing and code coverage
+- [How to Run Setup](https://github.com/lexibalchan/comp3607-project/wiki/How-to-Run-Setup)
+- [Analytics and Reporting](https://github.com/lexibalchan/comp3607-project/wiki/Analytics-and-Reporting)
+- [Collection and Telemetry](https://github.com/lexibalchan/comp3607-project/wiki/Collection-and-Telemetry)
+- [Testing and Validation](https://github.com/lexibalchan/comp3607-project/wiki/Testing-and-Validation)
 - JavaDocs and demonstration video
 
 ## Session and activity measurements
