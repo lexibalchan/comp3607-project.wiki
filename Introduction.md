@@ -28,4 +28,16 @@
 
 # Scope Objectives
 
+1. Telemetry Data Collection Boundaries
+
+The plugin will record IDE state changes, such as whether projects are opened or closed, class renames and changes within its compiled state, as well as editor history, with close attention to edit frequency and estimated active and idle time. Class creation and deletion will be detected by comparing a package class lists at key points, such as compiles. Each compile start, success and failure will be timestamped, and error counts, messages and line numbers will be noted. Compile intervals will be calculated by subtracting timestamps and held in memory until export. For execution, it will record when and how each run ended, and which class and method were involved. Console output, file navigation, mouse movements and activity outside BlueJ are excluded from the scope of the plugin function.
+
+2. Deliverables and Report Specifications
+
+With respect to deliverables, the plugin will export timestamped telemetry events to JSON with session metadata, including values such as student_id (placeholder), session_start, session_end, session_duration, total_compilations, successful_compilations, failed_compilations, total_runs and an events array of timestamped entries. The PDF report will be a maximum of two pages. It will contain two tables: compile outcomes with success rate and a timeline of class creations. Additionally, two charts will be included, showing the active versus idle time, and compilation error frequency by message. Reports will be generated automatically at session end or through manual export.
+
+3. Technical Integration and Performance
+
+In order to be seamlessly integrated with BlueJ, the plugin will be a Java Maven project built on the BlueJ Extensions API. Telemetry will be buffered through an in-memory list while the user works, so nothing is written to disk during typing. Basic multi-threading will be used: listeners will only hand events to a background worker, and report generation will also run off the GUI thread, keeping BlueJ responsive. One session will be tracked per BlueJ instance. On graceful shutdown, the plugin will save the JSON and PDF. If BlueJ closes unexpectedly, unsaved data may be lost, and the next launch will start a new session.
+
 # Project Purpose
