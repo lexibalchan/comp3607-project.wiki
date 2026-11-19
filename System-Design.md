@@ -79,7 +79,10 @@ Why this pattern was used:
 * Export execution is separated from the component that initiates the request.
 
 # UML Class Diagram
+<img width="7070" height="4500" alt="uml-class-diagram" src="https://github.com/user-attachments/assets/90f3b7a2-2529-49ea-b208-8aea3779b2d6" />
 
+Below you can open the PDF file containing the class diagram in order to zoom into the diagram since the text is small.
+[uml-class-diagram.pdf](https://github.com/user-attachments/files/35070511/uml-class-diagram.pdf)
 
 
 # SOLID Principles
@@ -96,6 +99,7 @@ The project also demonstrates the SOLID principles of object-oriented design.
 These principles help make the system easier to maintain, test and extend.
 
 # Design Considerations 
+
 ### Separation of concerns
 Collection, analytics, reporting and command execution are handled by separate packages. This prevents individual classes from becoming responsible for unrelated functionality.
 
