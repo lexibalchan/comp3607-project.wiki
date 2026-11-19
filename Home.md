@@ -33,6 +33,7 @@ Use the following pages to explore the project:
 - [How to Run Setup](https://github.com/lexibalchan/comp3607-project/wiki/How-to-Run-Setup)
 - [Analytics and Reporting](https://github.com/lexibalchan/comp3607-project/wiki/Analytics-and-Reporting)
 - [Collection and Telemetry](https://github.com/lexibalchan/comp3607-project/wiki/Collection-and-Telemetry)
+- [System Design](https://github.com/lexibalchan/comp3607-project/wiki/System-Design)
 - [Testing and Validation](https://github.com/lexibalchan/comp3607-project/wiki/Testing-and-Validation)
 
 ## Session and activity measurements
