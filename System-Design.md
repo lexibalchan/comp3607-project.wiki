@@ -57,7 +57,7 @@ Why this pattern was used:
 * Report-generation logic remains separated by format.
 * Strategies can be changed at runtime.
 
-###Command Pattern
+### Command Pattern
 The Command pattern is implemented in the commands package to encapsulate report export operations into individual objects.
 
 The implementation consists of:
