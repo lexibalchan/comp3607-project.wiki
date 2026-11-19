@@ -78,11 +78,9 @@ Why this pattern was used:
 * Additional export commands can be introduced without changing the invoker.
 * Export execution is separated from the component that initiates the request.
 
-# UML Class Diagram
-<img width="7070" height="4500" alt="uml-class-diagram" src="https://github.com/user-attachments/assets/90f3b7a2-2529-49ea-b208-8aea3779b2d6" />
-
+# Class Diagram
 Below you can open the PDF file containing the class diagram in order to zoom into the diagram since the text is small.
-[uml-class-diagram.pdf](https://github.com/user-attachments/files/35070511/uml-class-diagram.pdf)
+[Class Diagram.pdf](https://github.com/user-attachments/files/35070511/uml-class-diagram.pdf)
 
 
 # SOLID Principles
