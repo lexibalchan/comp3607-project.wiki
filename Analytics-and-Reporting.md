@@ -130,5 +130,54 @@ Unlike the PDF report, the JSON report preserves the more complete telemetry inf
 The ** PDFExportStrategy** class uses Apache PDFBox to generate a two-page PDF report.
 
 The PDF is divided into two sections: 
+### Page 1 - Session Summary
+* Overall session statistics.
+* Compilation outcomes and success rate.
+* Estimated active and idle time.
+* A visual representation of activity.
+* The five most frequent compiler errors.
 
+### Page 2 - Class and Method Progression
+* Class creation and removal activity.
+* Method additions and removals.
+* A chronological progression timeline.
+
+To maintain a readable two-page layout, the PDF displays a maximum of five compiler-error messages and eighteen class/method progression events. The JSON report retains the more complete event information.
+
+# Worked Example : Compilation Analysis
+Consider a development session where a student attempts to compile their project twice.
+
+During the first attempt, a missing semicolon causes the compilation to fail. The student corrects the error and successfully compiles the project on the second attempt.
+
+The relevant telemetry events are:
+1. **COMPILE_STARTED** - The first compilation begins.
+2. **COMPILE_ERROR** - BlueJ supplies the compiler diagnostic.
+3. **COMPILE_FAILURE** - The first compilation fails.
+4. **COMPILE_STARTED** - The second compilation begins.
+5. **COMPILE_SUCCESS** - The corrected project compiles successfully.
+
+The analytics component calculates:
+* Two compilation attempts.
+* One compilation failure.
+* One successful compilation.
+* A compilation success rate of 50%
+
+The **COMPILE_ERROR** event provides additional diagnostic information, but it does not count as another compilation attempt.
+
+# Source Code
+The analytics classes are located in:
+ 
+[src/main/java/tt/uwi/analytics](https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/analytics)
+
+The telemetry session and event models are located in: 
+
+[src/main/java/tt/uwi/telemetry] (https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/telemetry/model)
+
+The export strategies and reporting implementation are located in:
+
+[src/main/java/tt/uwi/export] (https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/export)
+
+The export commands are located in:
+
+[src/main/java/tt/uwi/commands] ( https://github.com/lexibalchan/comp3607-project/tree/main/src/main/java/tt/uwi/commands)
 
