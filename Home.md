@@ -28,13 +28,12 @@ method progression.
 
 ## Documentation
 
-This wiki will cover:
+Use the following pages to explore the project:
 
 - [How to Run Setup](https://github.com/lexibalchan/comp3607-project/wiki/How-to-Run-Setup)
 - [Analytics and Reporting](https://github.com/lexibalchan/comp3607-project/wiki/Analytics-and-Reporting)
 - [Collection and Telemetry](https://github.com/lexibalchan/comp3607-project/wiki/Collection-and-Telemetry)
 - [Testing and Validation](https://github.com/lexibalchan/comp3607-project/wiki/Testing-and-Validation)
-- JavaDocs and demonstration video
 
 ## Session and activity measurements
 
@@ -43,7 +42,7 @@ exported manually or when BlueJ shuts down normally.
 
 Active and idle time are estimates based on recorded editing
 events. They do not measure attention or productivity.
-The plugin does not store the source test entered during editing.
+The plugin does not store the source text entered during editing.
 
 ## Repository
 
