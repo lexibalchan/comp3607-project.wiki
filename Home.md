@@ -34,6 +34,7 @@ Use the following pages to explore the project:
 - [Analytics and Reporting](https://github.com/lexibalchan/comp3607-project/wiki/Analytics-and-Reporting)
 - [Collection and Telemetry](https://github.com/lexibalchan/comp3607-project/wiki/Collection-and-Telemetry)
 - [System Design](https://github.com/lexibalchan/comp3607-project/wiki/System-Design)
+- [Generated JavaDoc for API](https://github.com/lexibalchan/comp3607-project/wiki/Generated-JavaDoc-for-API)
 - [Testing and Validation](https://github.com/lexibalchan/comp3607-project/wiki/Testing-and-Validation)
 
 ## Session and activity measurements
