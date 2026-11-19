@@ -81,9 +81,8 @@ Why this pattern was used:
 # Class Diagram
 Below you can open the PDF file containing the class diagram in order to zoom into the diagram since the text is small.
 [Class Diagram.pdf](https://github.com/user-attachments/files/35070511/uml-class-diagram.pdf)
-<img width="2685" height="1889" alt="Mermaid diagram" src="https://github.com/user-attachments/assets/fd57fc38-f464-4a1a-a4af-20816631722c" />
 
-
+[Mermaid diagram.pdf](https://github.com/user-attachments/files/35070722/Mermaid.diagram.pdf)
 
 # SOLID Principles
 The project also demonstrates the SOLID principles of object-oriented design.
