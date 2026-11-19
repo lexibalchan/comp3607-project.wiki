@@ -9,7 +9,7 @@
 |-------------|------------|
 | Nicholai Narine | 816010224 |
 | Lexi Balchan | 816044304 |
-| Member 3 | ID | 
+| Valmikki Ramnath| 816045504 | 
 
 ## Project Overview
 
